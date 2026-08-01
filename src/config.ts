@@ -2,190 +2,165 @@ export const config = {
     developer: {
         name: "Manan",
         fullName: "Manan Dudeja",
-        title: "AI & Full-Stack Developer",
-        description: "AI & Full-Stack Developer building intelligent systems and modern web applications. Passionate about machine learning, deep learning, and creating next-gen autonomous agents."
+        title: "AI/ML Engineer",
+        description: "AI Researcher & Full Stack AI Developer passionate about multimodal learning, LLMs, computer vision, and production-ready AI systems."
     },
     social: {
-        github: "red1-for-hek",
+        github: "dudejamanan",
         email: "manan2006dudeja@gmail.com",
-        location: "India"
+        location: "Gurugram, Haryana, India"
     },
     about: {
         title: "About Me",
-        description: "I am a self-taught AI & Full-Stack Developer from Gurgaon,India. I build intelligent systems, chatbots, and modern web applications. My expertise includes Machine Learning, Deep Learning, NLP, and Full-Stack Web Development with React, Node.js, and Python. Currently building next-gen AI Agents and JARVIS-like Personal Assistants. I have a competitive programming mindset and a deep passion for automation. Code is poetry, AI is the canvas."
+        description: "AI Researcher & Full Stack AI Developer passionate about multimodal learning, LLMs, computer vision, and production-ready AI systems. Currently pursuing B.Tech in Computer Science and Engineering at VIT Chennai. Research Intern at IIT Ropar working on multimodal semantic segmentation. Head of Research & Development at HackClub VIT Chennai. Passionate about building complete AI products, optimizing models, and deploying production-ready systems using Docker and Kubernetes."
     },
     experiences: [
         {
-            position: "Learning Something New",
-            company: "Self-Development",
-            period: "2025 - Present",
+            position: "Research Intern",
+            company: "IIT Ropar",
+            period: "May 2026 – Present",
             location: "India",
-            description: "Continuously exploring emerging technologies, researching advanced AI systems, and pushing the boundaries of what's possible in tech.",
+            description: "Working on multimodal semantic segmentation research. Designed M²FA-Net, compared against 11 SOTA models, conducted extensive ablation studies, and submitted manuscript to Artificial Intelligence Review.",
             responsibilities: [
-                "Researching cutting-edge AI and ML technologies",
-                "Experimenting with new frameworks and tools",
-                "Contributing to open-source projects",
-                "Building innovative personal projects"
+                "Multimodal semantic segmentation research",
+                "Designed M²FA-Net architecture",
+                "Conducted ablation studies and hyperparameter optimization",
+                "Benchmarked against 11 State-of-the-Art models",
+                "Submitted research manuscript to Artificial Intelligence Review"
             ],
-            technologies: ["Research", "Innovation", "Open Source", "New Tech"]
+            technologies: ["PyTorch", "Deep Learning", "Computer Vision", "Semantic Segmentation", "Transformers", "Research"]
         },
         {
-            position: "AI Engineer",
-            company: "Freelance & Projects",
-            period: "2025",
+            position: "Generative AI Associate",
+            company: "Dezors",
+            period: "Jan 2026 – Apr 2026",
             location: "India",
-            description: "Developing intelligent AI systems, chatbots, and machine learning solutions. Building next-gen conversational AI agents and JARVIS-like personal assistants.",
+            description: "Worked on Blank AI - an AI document generation system. Implemented partial document editing, version control, and production deployment using Docker and Kubernetes.",
             responsibilities: [
-                "Building AI-powered chatbots and conversational agents",
-                "Developing machine learning models with TensorFlow and PyTorch",
-                "Working with LLMs and transformer architectures",
-                "Creating autonomous AI systems and automation tools"
+                "AI document generation system development",
+                "Partial document editing implementation",
+                "Version control systems",
+                "Production deployment with Docker and Kubernetes",
+                "AI-powered document processing"
             ],
-            technologies: ["Python", "TensorFlow", "PyTorch", "LLMs", "NLP", "AI Agents"]
+            technologies: ["Python", "FastAPI", "Docker", "Kubernetes", "LLMs", "Generative AI"]
         },
         {
-            position: "Full-Stack Developer",
-            company: "Freelance & Projects",
+            position: "Head of Research & Development",
+            company: "HackClub VIT Chennai",
+            period: "2025 – Present",
+            location: "India",
+            description: "Leading AI/ML initiatives, mentoring members, conducting workshops, and organizing technical events. Led research projects and built multiple AI systems.",
+            responsibilities: [
+                "Led AI/ML initiatives and research projects",
+                "Mentored club members in AI/ML",
+                "Conducted AI workshops with 50+ participants",
+                "Organized technical events and hackathons",
+                "Built end-to-end AI systems for club projects"
+            ],
+            technologies: ["AI/ML", "Leadership", "Workshops", "Research", "Python", "PyTorch"]
+        },
+        {
+            position: "Machine Learning Intern",
+            company: "Navodita Infotech",
             period: "2024",
             location: "India",
-            description: "Built complete web applications from frontend to backend. Developed responsive UIs, RESTful APIs, and database solutions for various clients and projects.",
+            description: "Gained hands-on experience in machine learning model development and deployment. Worked on real-world ML projects and data analysis.",
             responsibilities: [
-                "Developing full-stack web applications using React and Node.js",
-                "Building RESTful APIs and integrating databases",
-                "Creating responsive and interactive user interfaces",
-                "Deploying and maintaining web applications"
+                "Machine learning model development",
+                "Data preprocessing and analysis",
+                "Model training and evaluation",
+                "Collaborated on production ML systems"
             ],
-            technologies: ["React", "Node.js", "MongoDB", "Express", "Next.js", "TypeScript"]
-        },
-        {
-            position: "Python Developer",
-            company: "Self-Taught & Projects",
-            period: "2023",
-            location: "India",
-            description: "Dove deep into Python programming, building automation scripts, bots, and mastering the fundamentals of software development and problem-solving.",
-            responsibilities: [
-                "Learning Python programming and core concepts",
-                "Building automation scripts and Discord bots",
-                "Exploring data structures and algorithms",
-                "Participating in competitive programming"
-            ],
-            technologies: ["Python", "Automation", "Scripting", "Discord.py", "Problem Solving"]
-        },
-        {
-            position: "Graphic Designer",
-            company: "Freelance",
-            period: "2022",
-            location: "India",
-            description: "Started my creative journey as a graphic designer, creating logos, banners, and visual content. This sparked my passion for technology and digital creation.",
-            responsibilities: [
-                "Designing logos and brand identity materials",
-                "Creating social media graphics and banners",
-                "Working with clients on creative projects",
-                "Learning design principles and visual aesthetics"
-            ],
-            technologies: ["Photoshop", "Illustrator", "Canva", "Figma", "Visual Design"]
-        },
-        {
-            position: "Microsoft Office",
-            company: "Begin Learning",
-            period: "2021",
-            location: "India",
-            description: "Started my journey into the digital world by learning Microsoft Office tools. This foundational step introduced me to computers and sparked my curiosity for technology.",
-            responsibilities: [
-                "Learning Microsoft Word, Excel, and PowerPoint",
-                "Creating documents and presentations",
-                "Understanding basic computer operations",
-                "Building foundational digital skills"
-            ],
-            technologies: ["MS Word", "MS Excel", "MS PowerPoint", "Computer Basics"]
+            technologies: ["Python", "Scikit-learn", "Pandas", "Machine Learning", "Data Analysis"]
         }
     ],
     projects: [
         {
             id: 1,
-            title: "Drishti",
-            category: "AI / LLM",
-            technologies: "Python, PyTorch, Transformers, FastAPI, React, MongoDB",
+            title: "M²FA-Net",
+            category: "Computer Vision / Research",
+            technologies: "PyTorch, DeepLabV3, CBAM Attention, Multi-level Feature Fusion, Semantic Segmentation",
             image: "/images/drishti.png",
-            description: "Bangladesh's first intelligent advanced AI chatbot powered by a custom Large Language Model. Features natural language understanding, contextual conversations, and multilingual support including Bengali."
+            description: "A multimodal semantic segmentation framework for crop weed detection using RGB images, multispectral imagery and vegetation indices. Achieved 80.79% IoU and 89.21% Dice. Submitted to Artificial Intelligence Review."
         },
         {
             id: 2,
-            title: "VoteChain",
-            category: "Blockchain",
-            technologies: "Solidity, Web3.js, React, Ethereum, IPFS, MetaMask, Node.js",
+            title: "VARSE",
+            category: "AI / RAG",
+            technologies: "Python, FAISS, RAG, LLMs, Transcript Processing, Semantic Search",
             image: "/images/votechain.png",
-            description: "A decentralized election system built on blockchain technology ensuring transparent, tamper-proof, and verifiable voting. Features smart contracts for vote integrity and real-time result tracking."
+            description: "Video Analysis & Retrieval Engine featuring multi-video reasoning, RAG-based transcript processing, FAISS semantic search, cross-video comparison, and LLM-powered explanations."
         },
         {
             id: 3,
-            title: "EIE - Earthquake Impact Estimator",
-            category: "IoT / Hardware",
-            technologies: "Arduino, C++, IoT Sensors, Python, ML, React",
+            title: "Neural Machine Translation",
+            category: "Deep Learning",
+            technologies: "Python, PyTorch, Transformers, Multi-head Attention, Beam Search, BLEU Evaluation",
             image: "/images/eie.png",
-            description: "A practical circuit-based IoT system utilizing Arduino to predict earthquakes before they strike. Integrates hardware sensors for real-time seismic detection and impact estimation."
+            description: "English to German Transformer built completely from scratch. Features encoder-decoder architecture, multi-head attention mechanism, beam search decoding, and GPU training with BLEU evaluation."
         },
         {
             id: 4,
-            title: "GameKroy",
-            category: "Full Stack",
-            technologies: "React, Node.js, MongoDB, Express, Stripe, TailwindCSS",
+            title: "BlueWatch AI",
+            category: "AI / Law Enforcement",
+            technologies: "Python, AI Agents, Database Querying, Analytics, Case Search",
             image: "/images/gamekroy.png",
-            description: "A full-featured e-commerce platform for gaming products. Includes user authentication, product catalog, shopping cart, secure payments, order tracking, and admin dashboard."
+            description: "Law Enforcement Assistant capable of database querying, crime analytics, case search, and AI-powered law enforcement support. Built for real-world law enforcement applications."
         },
         {
             id: 5,
-            title: "RedxChess",
-            category: "AI / Game Engine",
-            technologies: "Python, C++, Neural Networks, Bitboards, UCI Protocol",
+            title: "AI Meeting Notes Assistant",
+            category: "AI / Productivity",
+            technologies: "Python, RAG, Speech Recognition, LLMs, Knowledge Base",
             image: "/images/redxchess.png",
-            description: "A high-performance chess engine rated 3640 ELO. Features advanced search algorithms, neural network evaluation, and optimized bitboard representation for lightning-fast move generation."
+            description: "Built for HackClub featuring meeting transcription, action item extraction, RAG knowledge base, and searchable meeting history. Automates meeting documentation and insights."
         },
         {
             id: 6,
-            title: "Floodhub",
-            category: "AI / ML",
-            technologies: "Python, TensorFlow, Pandas, React, FastAPI, GIS",
+            title: "Vaasippu Nanban",
+            category: "AI / Accessibility",
+            technologies: "Python, OCR, Local LLM, Speech Recognition, Tamil/Hindi NLP",
             image: "/images/floodhub.png",
-            description: "A flood prediction model specifically designed for Bangladesh's river systems. Analyzes weather patterns, water levels, and historical data to provide accurate flood forecasts and alerts."
+            description: "AI document accessibility application with OCR, local LLM for Tamil/Hindi explanation, speech output, and offline-first architecture. Making documents accessible in regional languages."
         },
         {
             id: 7,
-            title: "Phoenix",
-            category: "AI Assistant",
-            technologies: "Python, Speech Recognition, PyAutoGUI, OpenAI API, Tkinter",
+            title: "Pulse Guard",
+            category: "Healthcare / ML",
+            technologies: "Python, Machine Learning, Streamlit, XGBoost, Health Prediction",
             image: "/images/phoenix.png",
-            description: "A JARVIS-inspired personal AI desktop assistant. Controls system functions, manages tasks, answers queries, automates workflows, and provides voice-activated computing experience."
+            description: "Healthcare ML platform for health prediction using machine learning models. Built with Streamlit and XGBoost for accurate health risk assessment and prediction."
         },
         {
             id: 8,
-            title: "HekTools",
-            category: "Security / Android",
-            technologies: "Kotlin, Android SDK, Firebase, Python, Encryption",
+            title: "Smart Intruder Detection",
+            category: "Hardware + AI",
+            technologies: "Arduino, RFID, OpenCV, Computer Vision, Speech Alerts",
             image: "/images/hektools.png",
-            description: "An advanced Android monitoring and security research tool. Features remote device management, activity logging, and encrypted data transmission for security testing purposes."
+            description: "Hardware + AI system using Arduino and RFID with OpenCV for intruder detection. Features computer vision-based monitoring and automated speech alerts for security."
         }
     ],
     contact: {
         email: "manan2006dudeja@gmail.com",
-        github: "https://github.com/red1-for-hek",
-        linkedin: "https://linkedin.com/in/red1-for-hek",
-        twitter: "https://x.com/red_1_ul",
-        facebook: "https://www.facebook.com/redoyanulhaque.hacker.official",
-        instagram: "https://www.instagram.com/red_1_ul"
+        github: "https://github.com/dudejamanan",
+        linkedin: "https://linkedin.com/in/dudejamanan",
+        twitter: "",
+        facebook: "",
+        instagram: ""
     },
     skills: {
         develop: {
-            title: "AI DEVELOPER",
-            description: "Building intelligent systems & AI solutions",
-            details: "Developing AI agents, chatbots, and machine learning models using Python, TensorFlow, and PyTorch. Specializing in LLMs, NLP, deep learning, and autonomous systems.",
-            tools: ["Python", "TensorFlow", "PyTorch", "OpenCV", "Scikit-learn", "LLMs", "NLP", "Deep Learning", "Chatbots", "AI Agents"]
+            title: "AI / ML ENGINEER",
+            description: "Building intelligent systems & AI research",
+            details: "Specializing in Computer Vision, Deep Learning, LLMs, and production-ready AI systems. Experience with CNNs, Transformers, Vision Transformers, Semantic Segmentation, and RAG.",
+            tools: ["Python", "PyTorch", "TensorFlow", "Scikit-learn", "OpenCV", "LangChain", "HuggingFace", "Ollama", "RAG", "LLMs", "FAISS", "Pandas", "NumPy", "Matplotlib", "Seaborn", "XGBoost"]
         },
         design: {
-            title: "FULL-STACK",
-            description: "Modern web development & scalable applications",
-            details: "Building responsive and performant web applications using React, Next.js, Node.js, and databases. Creating seamless user experiences with modern UI/UX principles.",
-            tools: ["React", "Next.js", "Node.js", "TypeScript", "MongoDB", "PostgreSQL", "TailwindCSS", "REST APIs", "Docker", "Git"]
+            title: "BACKEND & DEPLOYMENT",
+            description: "Production-ready AI systems deployment",
+            details: "Building scalable backend systems and deploying AI applications using FastAPI, Docker, and Kubernetes. Experience with REST APIs, databases, and container orchestration.",
+            tools: ["FastAPI", "Flask", "Docker", "Kubernetes", "MySQL", "REST APIs", "Git", "GitHub", "VS Code"]
         }
     }
 };
